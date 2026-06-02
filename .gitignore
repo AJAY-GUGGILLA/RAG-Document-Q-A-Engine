@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+venv/
+env/
+chroma_store/
+*.db
+.DS_Store
+*.log
